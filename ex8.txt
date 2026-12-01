@@ -1,0 +1,69 @@
+PHAN 1: KHU VUC REPORT 
+[BUOC 1: GAN TANG NOI DUNG & TINH LINE-HEIGHT]
+Quy tac line-height:
+- H1, H2, H3 (> 16px): he so tu 1.2 den 1.35, lam tron thanh so nguyen px.
+- Body, Caption: he so tu 1.4 den 1.6, lam tron thanh so nguyen px.
+8 noi dung bat buoc cua hoa don:
+1. Tong thanh toan: 68.400d
+   -> Tang: H1 (32px) | He so 1.25: 32 x 1.25 = 40px
+2. Dong cuoc: Cuoc 12 km: 57.000d
+   -> Tang: Body (16px) | He so 1.5: 16 x 1.5 = 24px
+3. Dong phu phi: Phu phi gio cao diem x1.2: +11.400d
+   -> Tang: Body (16px) | He so 1.5: 16 x 1.5 = 24px
+4. Lo trinh: 85 Hang Non den San bay Noi Bai
+   -> Tang: H3 (20px) | He so 1.3: 20 x 1.3 = 26px
+5. Ten tai xe: Le Quang Minh
+   -> Tang: H2 (24px) | He so 1.25: 24 x 1.25 = 30px
+6. Bien so xe: 30K-108.01
+   -> Tang: H2 (24px) | He so 1.25: 24 x 1.25 = 30px
+7. Ma chuyen: GR-20108K
+   -> Tang: H3 (20px) | He so 1.3: 20 x 1.3 = 26px
+8. Ghi chu: Hoa don dien tu da gui ve email cua ban
+   -> Tang: Caption (12px) | He so 1.5: 12 x 1.5 = 18px
+[BUOC 3: KIEM TRA MA DINH DANH (GR-20108K VA 30K-108.01)]
+Khi phong to va kiem tra ma chuyen GR-20108K bang font don cach (Monospace):
+- Ky tu "0" (so khong): xuat hien 2 lan (tai vi tri thu 4 va thu 6: GR-2[0]1[0]8K).
+- Ky tu "1" (so mot): xuat hien 1 lan (tai vi tri thu 5: GR-20[1]08K).
+- Ky tu "O" (chu O): xuat hien 0 lan.
+- Ky tu "I" (chu I): xuat hien 0 lan.
+-> Tong cong co 3 ky tu thuoc nhom de nham (0, O, 1, I) trong ma GR-20108K
+   (gom 2 chu so "0" va 1 chu so "1").
+Ly do dung font Monospace:
+- Moi ky tu co do rong co dinh, net tach ro rang giua so "0" va chu "O", cung
+  nhu giua so "1" va chu "I", giup Quynh doi chieu chinh xac tung ky tu voi
+  tin nhan ma khong bi doc nham.
+[BUOC 4: MINH DA AP DUNG O DAU (2 DONG)]
+Minh da ap dung o dau: Da ap dung cach gan tang chu (H1 - Caption), quy tac
+line-height va font Monospace cho ma don hang tren man hinh Chi tiet don hang /
+Hoa don cua ung dung dat do an / mua sam truc tuyen ma minh thuong dung.
+Minh da ap dung o dau: Cu the da gan Tong thanh toan vao H1 (32px, line-heigh
+40px), Ma don hang vao H3 (20px, line-height 26px, font Monospace), Ten mon /
+Phi giao hang vao Body (16px, line-height 24px), va Ghi chu hoa don / trang
+thai vao Caption (12px, line-height 18px).
+PHAN 2: KHU VUC DESIGN (HUONG DAN DUNG TREN FIGJAM)
+[1. BO CUC 8 NOI DUNG TRONG KHUNG 375 x 812]
+- Tong thanh toan: 68.400d
+  + Tang: H1 | 32px | Bold (700) | line-height: 40px | Mau: #0F172A (hoac #059669)
+  + Dat o vi tri de thay nhat ngay lan nhin dau.
+- Tai xe & Bien so: Le Quang Minh | 30K-108.01
+  + Ten tai xe: H2 | 24px | SemiBold (600) | line-height: 30px | Font chinh
+  + Bien so xe (30K-108.01): H2 | 24px | Bold (700) | line-height: 30px | Monospace
+- Ma chuyen: GR-20108K
+  + Tang: H3 | 20px | Bold (700) | line-height: 26px | Font Monospace
+- Lo trinh: 85 Hang Non den San bay Noi Bai
+  + Tang: H3 | 20px | Medium/SemiBold | line-height: 26px | Font chinh
+  + Quy tac: Toi da 2 dong; neu dai hon phai cat bang dau ba cham (...).
+- Cac dong khoan muc tien (moi dong chi 1 dong, ten can trai, so giang thang le phai):
+ + Trai: Cuoc 12 km            Phai: 57.000d
+    Tang: Body | 16px | Regular (400) | line-height: 24px
+  + Trai: Phu phi gio cao diem x1.2    Phai: +11.400d
+    Tang: Body | 16px | Regular (400) | line-height: 24px
+- Ghi chu: Hoa don dien tu da gui ve email cua ban
+  + Tang: Caption | 12px | Regular (400) | line-height: 18px
+  + Quy tac: Toi da 2 dong; neu dai hon phai cat bang dau ba cham (...).
+  + Kiem tra ro net khi phong to va thu nho o co 12px.
+[4. KHUNG MAN HINH UNG DUNG THUC TE (BUOC 4)]
+- Dung them 1 khung 375 x 812 trong khu vuc Design cho hoa don/don hang cua
+  mot ung dung ban thuong dung.
+- Gan it nhat 4 noi dung that vao 4 tang voi line-height hop le.
+- Khong dung logo hoac anh co ban quyen.
